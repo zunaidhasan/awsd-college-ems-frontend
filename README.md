@@ -1,17 +1,11 @@
 # AWSD College EMS Frontend
 
-Modern Next.js 14 + Tailwind frontend for Abdul Wadud Shah Degree College Education Management System.
+Professional Next.js frontend with polished design from earlier discussions.
 
 ## Features
-- Bilingual (Bengali + English)
-- Professional educational UI
-- Responsive design
-- Integration ready with backend API
+- Full public landing page
+- Bilingual support
+- Responsive & modern UI
 
-## Setup
-```bash
-npm install
+## Run
 npm run dev
-```
-
-Visit http://localhost:3000
